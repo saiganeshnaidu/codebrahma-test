@@ -17,6 +17,7 @@ class UsersController < ApplicationController
     company_id = params[:company_id]
     return render json: {errors: ['User is not authorized to this content.']}, status: :unprocessable_entity unless User.where(id: params[:user_id].to_s).first&.company_id.to_s == params[:company_id]
 
+    # Added eager loading to prevent N+1 queries and latency
     invoices = Invoice.where(company_id: company_id.to_i).includes(:comments)
     orders   = Order.where(company_id: company_id.to_i).includes(:comments)
 
