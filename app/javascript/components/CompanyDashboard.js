@@ -69,23 +69,13 @@ export default function CompanyDashboard({ companyId, userId }) {
   const [invoices, setInvoices] = useState([]);
   const [orders, setOrders] = useState([]);
 
-  // useEffect(() => {
-  //   fetch(`/users/company_data?company_id=${companyId}&user_id=${userId}`)
-  //     .then((res) => res.json())
-  //     .then((data) => {
-  //       setInvoices(data.invoices || []);
-  //       setOrders(data.orders || []);
-  //     })
-  //     .catch((err) => console.error("Error fetching company data:", err));
-  // }, [companyId, userId]);
-
   useEffect(() => {
   fetch(`/users/company_data?company_id=${companyId}&user_id=${userId}`)
     .then(async (res) => {
       if (res.status === 422) {
         const errorData = await res.json();
         alert(errorData.errors.join(", "));
-        window.location.href = "/"; // redirect to home page
+        window.location.href = "/"; // redirect to home page, while accessing un-authorized resources
         return;
       }
       return res.json();

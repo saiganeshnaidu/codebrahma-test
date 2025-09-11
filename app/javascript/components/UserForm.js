@@ -61,7 +61,6 @@ export default function UserForm() {
   </h2>
 
   <form onSubmit={handleSubmit}>
-    {/* Name */}
     <div style={{ marginBottom: "1rem" }}>
       <label style={{ display: "block", fontWeight: 500, marginBottom: "0.25rem" }}>
         Name:
@@ -81,7 +80,6 @@ export default function UserForm() {
       />
     </div>
 
-    {/* Email */}
     <div style={{ marginBottom: "1rem" }}>
       <label style={{ display: "block", fontWeight: 500, marginBottom: "0.25rem" }}>
         Email:
@@ -101,7 +99,6 @@ export default function UserForm() {
       />
     </div>
 
-    {/* Company */}
     <div style={{ marginBottom: "1rem" }}>
       <label style={{ display: "block", fontWeight: 500, marginBottom: "0.25rem" }}>
         Company:
