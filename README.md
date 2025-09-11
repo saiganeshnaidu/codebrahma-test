@@ -13,12 +13,12 @@ Things you may want to cover:
 
 * Database creation
 
-* Database initialization
+* Database Migration
 
-* How to run the test suite
+Run --> npm run build:css
 
-* Services (job queues, cache servers, search engines, etc.)
+Run --> yarn build
 
-* Deployment instructions
+Run --> bin/rails db:seed
 
-* ...
+Start server.
