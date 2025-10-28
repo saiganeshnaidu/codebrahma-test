@@ -51,7 +51,7 @@ group :development do
   # Use console on exceptions pages [https://github.com/rails/web-console]
   gem "web-console"
   gem "pry", "~> 0.14.1"
-  gem 'tailwindcss-rails', '~> 2.3'
+  gem 'tailwindcss-rails', '~> 4.4'
 end
 
 group :test do
